@@ -1,0 +1,106 @@
+/* Reset */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+
+body{
+    background-color: #f4f6f9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Bio Container */
+
+.bio{
+    width: 650px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 2px solid #1e293b;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Headings */
+
+.bio h1,
+.bio h2{
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 15px;
+}
+
+/* Horizontal Line */
+
+.bio hr{
+    margin: 15px 0;
+    border: none;
+    height: 2px;
+    background-color: #cbd5e1;
+}
+
+/* Paragraph */
+
+.bio p{
+    font-size: 17px;
+    padding: 8px 0;
+    color: #334155;
+}
+
+/* Strong Text */
+
+.bio strong{
+    color: #0f172a;
+    display: inline-block;
+    width: 170px;
+}
+
+/* Hover Effect */
+
+.bio:hover{
+    transform: scale(1.01);
+    transition: 0.3s;
+}
+.details{
+    width: 650px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 2px solid #1e293b;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+.details h2{
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 15px;
+}
+
+.details hr{
+    margin: 15px 0;
+    border: none;
+    height: 2px;
+    background-color: #cbd5e1;
+}
+
+.details p{
+    font-size: 17px;
+    padding: 8px 0;
+    color: #334155;
+}
+
+.details strong{
+    color: #0f172a;
+    display: inline-block;
+    width: 190px;
+}
+
+.details:hover{
+    transform: scale(1.01);
+    transition: 0.3s;
+}

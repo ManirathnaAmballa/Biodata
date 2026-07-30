@@ -1,0 +1,28 @@
+.about{
+    padding:70px 100px;
+    background:#ffffff;
+    text-align:center;
+}
+
+.about h1{
+    font-size:48px;     /* Increased from 42px */
+    color:#0f172a;
+    margin-bottom:40px;
+}
+
+.about-content{
+    width:80%;
+    margin:auto;
+}
+
+.about-content p{
+    font-size:22px;     /* Increased from 18px */
+    line-height:1.9;
+    color:#555;
+    margin-bottom:20px;
+    text-align:justify;
+}
+
+.about-content strong{
+    color:#2563eb;
+}

@@ -1,0 +1,50 @@
+.education{
+    padding:80px 100px;
+    background:#ffffff;
+    text-align:center;
+}
+
+.education h1{
+    font-size:42px;
+    color:#0f172a;
+    margin-bottom:50px;
+}
+
+.education-container{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+    max-width:900px;
+    margin:auto;
+}
+
+.education-card{
+    background:#f8fafc;
+    padding:25px 30px;
+    border-left:6px solid #2563eb;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    text-align:left;
+    transition:0.3s;
+}
+
+.education-card:hover{
+    transform:translateX(8px);
+}
+
+.education-card h2{
+    color:#2563eb;
+    margin-bottom:8px;
+}
+
+.education-card h3{
+    color:#1e293b;
+    margin-bottom:10px;
+    font-size:20px;
+}
+
+.education-card p{
+    color:#475569;
+    font-size:17px;
+    line-height:1.7;
+}
